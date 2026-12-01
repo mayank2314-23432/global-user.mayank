@@ -7,7 +7,7 @@ const SITE = {
   role: "Game Developer",
   tagline: "I build games in Unity and Unreal Engine. Everything here is in active development.",
   about: "I'm a game developer working in Unity and Unreal Engine. I like systems-heavy games: physics, destruction, damage simulation, and unusual ways to play such as voice and webcam input.",
-  skills: ["Unreal Engine 5", "Unity 6", "C#", "C++", "Blueprints", "Gameplay programming", "Physics & destruction", "Enemy AI", "UI & menus", "VR"],
+  skills: ["Unreal Engine 5", "Unity 6", "C#", "C++", "Blueprints", "Gameplay programming", "Physics & destruction", "Gore & soft-body damage systems", "Enemy AI", "UI & menus", "VR"],
   github: "https://github.com/mayank2314-23432",        // e.g. "https://github.com/your-username"
   contactEmail: "",    // optional, shown as a contact button if filled in
 
@@ -36,11 +36,11 @@ const GAMES = [
     title: "Borrowed",
     engine: "Unity 6",
     genre: "Puzzle adventure",
-    status: "In development",
+    status: "Demo available",
     blurb: "You are a spirit orb that survives by possessing hosts. Each host is won by solving its own puzzle, played with your voice, microphone and webcam, or with keyboard and mouse.",
     accent: "#ff8a3c",
-    image: "",
-    links: { github: "https://github.com/mayank2314-23432/global-user.mayank/tree/main/games/Borrowed" }
+    image: "images/borrowed.jpg",
+    links: { play: "https://github.com/mayank2314-23432/global-user.mayank/releases/tag/borrowed-v1.0", github: "https://github.com/mayank2314-23432/global-user.mayank/tree/main/games/Borrowed" }
   },
   {
     title: "Burned Lines",
@@ -56,11 +56,11 @@ const GAMES = [
     title: "Havoworld",
     engine: "Unity",
     genre: "Destruction sandbox",
-    status: "In development",
+    status: "Demo available",
     blurb: "A physics destruction sandbox. Structures fracture into chunks and debris based on where and how hard they are hit, so every collapse plays out differently.",
     accent: "#2fd6a3",
     image: "",
-    links: { github: "https://github.com/mayank2314-23432/global-user.mayank/tree/main/games/Havoworld" }
+    links: { play: "https://github.com/mayank2314-23432/global-user.mayank/releases/tag/havoworld-v1.0", github: "https://github.com/mayank2314-23432/global-user.mayank/tree/main/games/Havoworld" }
   }
   // Add more games by copying a block above.
 ];
