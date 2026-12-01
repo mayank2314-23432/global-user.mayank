@@ -6,13 +6,13 @@
 
 ![Burned Lines](cover.jpg)
 
-A dark, gritty first-person survival shooter. Fight through a collapsing facility with limited stamina and a flashlight, while fire, falling ceilings and sparking wires are as dangerous as the enemies.
+A dark, gritty first-person survival shooter. Fight through a collapsing facility with limited stamina and a flashlight, where fire, falling ceilings and sparking wires are as dangerous as the enemies, and every shot lands on a detailed damage system.
 
-## Features in progress
+## Features
 
 - Sprint and stamina, flashlight, lean and cover
 - Environmental hazards: fire, collapsing floors, falling ceilings
-- Detailed damage system on enemies
+- Detailed location-based damage on enemies
 
 ## Follow the project
 

@@ -129,6 +129,9 @@
   @keyframes pulse { 50% { opacity: .3; } }
   h3 { font-size: 23px; letter-spacing: -.01em; line-height: 1.2; }
   .body p { color: var(--muted); font-size: 15px; }
+  .feats { list-style: none; display: grid; gap: 6px; margin: 0; padding: 0; }
+  .feats li { position: relative; padding-left: 18px; font-size: 14px; color: var(--text); opacity: .9; }
+  .feats li::before { content: "▸"; position: absolute; left: 0; color: var(--accent); }
   .card .actions { margin-top: auto; padding-top: 8px; }
   .card .btn { padding: 9px 14px; font-size: 13px; }
 
@@ -212,8 +215,8 @@
 <section id="games"><div class="wrap">
   <div class="head">
     <small>01 / PROJECTS</small>
-    <h2>Games in development</h2>
-    <p>Everything here is a work in progress. Each card links to its page on GitHub.</p>
+    <h2>Games</h2>
+    <p>Finished builds and games in development. Download playable builds or open each project's page on GitHub.</p>
   </div>
   <div class="grid" id="grid"></div>
 </div></section>
@@ -282,7 +285,7 @@
 
     // stats
     const engines = new Set(GAMES.map(g => (g.engine || "").split(" ")[0]).filter(Boolean));
-    $("stats").innerHTML = [[GAMES.length, "games in development"], [engines.size, "engines"], [(SITE.skills || []).length, "skills & tools"]]
+    $("stats").innerHTML = [[GAMES.length, "games"], [engines.size, "engines"], [(SITE.skills || []).length, "skills & tools"]]
       .map(([n, l]) => `<div class="stat"><b>${String(n).padStart(2, "0")}</b><span>${l}</span></div>`).join("");
 
     // skills
@@ -292,7 +295,7 @@
     const lines = [
       ["cmd", "whoami"], ["out", SITE.name.toLowerCase().replace(/\s+/g, "_")],
       ["cmd", "ls games/"], ...GAMES.map(g => ["out", slug(g.title) + "/"]),
-      ["cmd", "git status"], ["out ok", GAMES.length + " projects in active development"]
+      ["cmd", "git status"], ["out ok", GAMES.filter(g => /demo|released/i.test(g.status)).length + " playable builds, " + GAMES.filter(g => /development/i.test(g.status)).length + " in development"]
     ];
     const term = $("term");
     const addLine = ([cls, txt]) => { const d = document.createElement("div"); d.className = cls; d.textContent = txt; term.append(d); };
@@ -325,6 +328,7 @@
           </div>
           <h3>${esc(g.title)}</h3>
           <p>${esc(g.blurb)}</p>
+          ${(g.features || []).length ? `<ul class="feats">${g.features.map(f => `<li>${esc(f)}</li>`).join("")}</ul>` : ""}
           ${links || discord ? `<div class="actions">${discord}${links}</div>` : ""}
         </div>
       </article>`;

@@ -1,17 +1,17 @@
 # Borrowed
 
-![Borrowed](cover.jpg)
-
 **Status:** Completed (bug-fixing phase)  
 **Engine:** Unity 6  
 **Genre:** Puzzle adventure
 
-You are a spirit orb that survives by possessing hosts. Each host is won by solving its own puzzle, played with your voice, microphone and webcam, or with keyboard and mouse.
+![Borrowed](cover.jpg)
+
+You are a fragile spirit orb that survives by possessing hosts. Every host guards its own puzzle, and you solve them with your voice, microphone and webcam, or with keyboard and mouse, all while a predator hunts the orb between bodies.
 
 ## Features
 
 - Possession mechanic with a unique puzzle per host
-- Voice, microphone and webcam input, with keyboard and mouse fallback
+- Voice, microphone and webcam input with keyboard and mouse fallback
 - Predator AI that hunts the orb
 
 ## Download
@@ -24,4 +24,4 @@ You are a spirit orb that survives by possessing hosts. Each host is won by solv
 
 ---
 
-This repository is a showcase page. The game's source and assets are kept private privately.
+This repository is a showcase page. The game's source and assets are kept private.

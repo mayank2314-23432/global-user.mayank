@@ -6,13 +6,13 @@
 
 ![TeatherLab](cover.jpg)
 
-A first-person physics lab built around a custom soft-body damage system: targets deform, tear and break apart realistically under different weapons.
+A first-person physics lab built around a custom soft-body damage system. Targets are built from layered tissue that deforms, tears and breaks apart realistically, and every weapon leaves its own kind of damage.
 
-## Features in progress
+## Features
 
 - Custom soft-body damage plugin with layered tissue
-- Different weapons produce different damage
-- Persistent fragments and fluid effects
+- Weapon-specific damage: cuts, impacts and tears
+- Persistent fragments, gore and fluid effects
 
 ## Follow the project
 

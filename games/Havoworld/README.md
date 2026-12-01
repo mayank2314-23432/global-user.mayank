@@ -4,12 +4,14 @@
 **Engine:** Unity  
 **Genre:** Destruction sandbox
 
-A physics destruction sandbox. Structures fracture into chunks and debris based on where and how hard they are hit, so every collapse plays out differently.
+![Havoworld](cover.jpg)
+
+A physics destruction sandbox. Structures fracture into chunks and debris based on where and how hard they are hit, so every collapse plays out differently. Built to stay smooth even when whole buildings come down.
 
 ## Features
 
-- Impact-based fracture of structures
-- Chunk and debris physics with pooling for performance
+- Impact-based fracture driven by hit point and force
+- Chunk and debris physics with object pooling
 - Camera shake and impact effects
 
 ## Download
@@ -22,4 +24,4 @@ A physics destruction sandbox. Structures fracture into chunks and debris based 
 
 ---
 
-This repository is a showcase page. The game's source and assets are kept private privately.
+This repository is a showcase page. The game's source and assets are kept private.
